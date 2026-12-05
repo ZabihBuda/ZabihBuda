@@ -7,6 +7,12 @@
   Hi there, This is Zabihullah Zabih 👋
 </h1>
 
+<!-- Portfolio -->
+<p align="center">
+  <a href="https://zabihbuda.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20View%20my%20portfolio-zabihbuda.github.io-FFD60A?style=for-the-badge&labelColor=07090d" alt="View my portfolio" /></a>
+</p>
+<p align="center"><b>👉 <a href="https://zabihbuda.github.io">zabihbuda.github.io</a> — projects, experience and resume download</b></p>
+
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -53,8 +59,9 @@ Specialized in **Generative AI, NLP, Predictive Analytics, and Big Data Engineer
 
 ## 📫 Let’s Connect
 <p align="center">
+  <a href="https://zabihbuda.github.io"><img src="https://img.shields.io/badge/Portfolio-FFD60A?style=for-the-badge&logo=githubpages&logoColor=black" /></a>
   <a href="mailto:zabihullah.buda@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/zabih-buda-3b9b6076"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/zabih-ai/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
