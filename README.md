@@ -1,69 +1,64 @@
-<!-- Profile Banner -->
 <p align="center">
-  <img src="3.png" alt="Zabih Buda Banner" width="1000" />
+  <img src="3.png" alt="Zabihullah Zabih banner" width="1000" />
 </p>
 
-<h1 align="center">
-  Hi there, This is Zabihullah Zabih 👋
-</h1>
+<h1 align="center">Hi, I'm Zabihullah Zabih</h1>
+<h3 align="center">Data Scientist and Machine Learning Engineer · LLMs, RAG, NLP, analytics engineering</h3>
 
-<!-- Portfolio -->
 <p align="center">
   <a href="https://zabihbuda.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20View%20my%20portfolio-zabihbuda.github.io-FFD60A?style=for-the-badge&labelColor=07090d" alt="View my portfolio" /></a>
+  <a href="https://zabihbuda.github.io/Zabihullah_Zabih_Resume.pdf"><img src="https://img.shields.io/badge/Download%20resume-PDF-3AD6FF?style=for-the-badge&labelColor=07090d" alt="Download resume" /></a>
 </p>
-<p align="center"><b>👉 <a href="https://zabihbuda.github.io">zabihbuda.github.io</a> — projects, experience and resume download</b></p>
 
-<!-- Typing Animation -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Machine+Learning+Engineer;Generative+AI+%7C+NLP+%7C+RAG;Predictive+Analytics+Specialist;Turning+Data+Into+Strategy" alt="Typing SVG" />
-  </a>
-</p>
+<p align="center">Toronto, Canada · Open to relocation in the U.S. · Canadian citizen, eligible for TN work authorization</p>
 
 ---
 
-## 🚀 About Me
-I’m a **Machine Learning Engineer & Data Scientist** who builds AI solutions that deliver measurable business impact.  
-Specialized in **Generative AI, NLP, Predictive Analytics, and Big Data Engineering**, I create scalable pipelines and deploy production-ready models on cloud platforms.
+### Selected results
 
----
+| 40% | 35% | 30% | 50–80% |
+|:---:|:---:|:---:|:---:|
+| faster financial document review with LLM workflows | better retrieval accuracy from RAG pipelines | faster enterprise reporting at Deloitte | less ETL preparation effort at Forma AI |
 
-## 🛠 Tech Stack
-<p align="center">
+### What I do
+
+I build LLM-powered analytics, NLP and retrieval-augmented generation (RAG) systems that make enterprise workflows measurably faster. About ten years in data: analyst at New York University and the International Rescue Committee, data analyst at Sykes, analytics engineer at Forma AI, data scientist consultant at Deloitte, and now freelance AI developer at Outlier AI.
+
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Chat with your files](https://github.com/ZabihBuda/Multi-Functional_Agentic_AI_Project) | Ask questions about spreadsheets, documents, images or audio; Claude runs real Python on tables and cites sources | Python, Streamlit, Claude API |
+| [Voice chat agent](https://github.com/ZabihBuda/voice-chat-agent) | Speak a question, hear an answer grounded in the business's own knowledge | Azure Speech, Azure OpenAI, FastAPI |
+| [Toxic comment classification](https://github.com/ZabihBuda/text_toxicity) | NLP model that sorts social media comments to filter abusive content | Python, NLP |
+| [Sales forecasting for Top4Sport](https://github.com/ZabihBuda/Sales-Prediction-for-Top4Sport) | Daily, weekly and monthly sales forecasts across fifteen European countries | Python, machine learning |
+| [Business performance dashboard](https://public.tableau.com/app/profile/zabihullah.zabih8653/viz/DataVisualizationFinallProject/BusinessOverview?publish=yes) | Sales, profit and customers by region and product, 2018–2021 | Tableau |
+| [Flight delay prediction](https://github.com/ZabihBuda/Flight-Delays-Prediction) | Predicting arrival delays for U.S. commercial flights | SQL, PostgreSQL, machine learning |
+
+### Tech stack
+
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
 </p>
 
----
+### Education
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zabihbuda&show_icons=true&theme=tokyonight" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zabihbuda&theme=tokyonight" width="48%" />
-</p>
+- Master of Management in Artificial Intelligence, Schulich School of Business (2024)
+- Diploma in Data Science, Lighthouse Labs (2021)
+- M.Ed., Education Policy and Leadership, University at Albany (2010)
+- BBA, Business Administration and Management, American University of Afghanistan (2010)
 
----
+### Let's connect
 
-## 💼 Career Highlights
-- 🛠 **AI Financial Document Analysis Tool** → Cut review time by **40%**, improved retrieval accuracy by **35%**  
-- ⚡ **Optimized ETL Pipelines** → Reduced processing time by **50%** for faster analytics  
-- 🤖 **Generative AI Chatbot** using GPT-4, LLaMA-2, and Mistral → Reduced hours of manual work to seconds  
-- 📊 Built dashboards → Improved strategic planning efficiency by **15%**  
-
----
-
-## 📫 Let’s Connect
-<p align="center">
+<p>
   <a href="https://zabihbuda.github.io"><img src="https://img.shields.io/badge/Portfolio-FFD60A?style=for-the-badge&logo=githubpages&logoColor=black" /></a>
-  <a href="mailto:zabihullah.buda@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/zabih-ai/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:zabihullah.buda@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
-
----
-
-💡 *"Turning data into strategy, one model at a time."*
